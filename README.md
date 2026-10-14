@@ -12,7 +12,7 @@ password: 123
 
 The folder was organized by:
 index.html is in the main folder as the home page.
-pages folder contains login.html, signup.html, feed.html (used as the Library page), profile.html, inbox.html, and about.html
+pages folder contains login.html, signup.html, feed.html (used as the Main Feed and Library page), profile.html, inbox.html, and about.html
 
 src/css/style.css contains the basic CSS styling and flexbox layout.
 src/js/main.js has the simple JavaScript functions for click buttons and page navigation.
