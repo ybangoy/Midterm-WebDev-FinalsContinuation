@@ -48,3 +48,14 @@ const replyButton = (a) =>{
 const goHome = () =>{
 	document.location.href = '../index.html';
 }
+
+const postButton = (a) =>{
+	console.log(a)
+	alert('new post shared: ' + a);
+}
+
+
+const likeButton = () =>{
+	console.log('liked')
+	alert('you liked this post!');
+}
