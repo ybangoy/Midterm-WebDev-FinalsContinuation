@@ -1,1 +1,38 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Login</title>
+		<link rel="stylesheet" href="../src/css/style.css">
+	</head>
 
+	<body>
+
+		<div id="top_section">
+			<h1 onclick="goHome()">NovelLight</h1>
+			<div>
+				<a href="../index.html">Home</a>
+				<a href="login.html">Login</a>
+				<a href="signup.html">Signup</a>
+				<a href="about.html">About</a>
+			</div>
+		</div>
+
+		<div id="middle_section">
+			<div id="box3">
+				<h2>Login Page</h2>
+				username
+				<input id='user' type='text'>
+				password
+				<input id='pass' type='text'>
+
+				<button type="button" onclick="loginButton( document.getElementById('user').value ,document.getElementById('pass').value )">Click to Login</button>
+			</div>
+		</div>
+
+		<div id="bottom_section">
+			<p>NovelLight Login</p>
+		</div>
+
+		<script src="../src/js/main.js"></script>
+	</body>
+</html>
