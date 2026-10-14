@@ -1,1 +1,48 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Inbox</title>
+		<link rel="stylesheet" href="../src/css/style.css">
+	</head>
 
+	<body>
+
+		<div id="top_section">
+			<h1 onclick="goHome()">NovelLight</h1>
+			<div>
+				<a href="feed.html">Library</a>
+				<a href="inbox.html">Inbox</a>
+				<a href="profile.html">Profile</a>
+				<a href="about.html">About</a>
+				<a href="../index.html">Logout</a>
+			</div>
+		</div>
+
+		<div id="middle_section">
+			<h2>My Inbox</h2>
+
+			<div id="box2">
+				<h3>From: Rodel</h3>
+				<p>Bro stop gooning webnovels we have a webdev task today! Also let me copy please..?</p>
+				reply
+				<input id='msg1' type='text'>
+				<button type="button" onclick="replyButton( document.getElementById('msg1').value )">Send</button>
+			</div>
+
+			<div id="box2">
+				<h3>From: Truck-kun</h3>
+				<p>Hello you have been reading isekai novels for 10 hours. Do you want to be reincarnated into a fantasy world or finish your goddamn task first?</p>
+				reply
+				<input id='msg2' type='text'>
+				<button type="button" onclick="replyButton( document.getElementById('msg2').value )">Send</button>
+			</div>
+
+		</div>
+
+		<div id="bottom_section">
+			<p>NovelLight Inbox</p>
+		</div>
+
+		<script src="../src/js/main.js"></script>
+	</body>
+</html>
