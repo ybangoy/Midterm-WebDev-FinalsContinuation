@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 	<head>
-		<title>Library</title>
+		<title>Main Feed</title>
 		<link rel="stylesheet" href="../src/css/style.css">
 	</head>
 
@@ -10,7 +10,7 @@
 		<div id="top_section">
 			<h1 onclick="goHome()">NovelLight</h1>
 			<div>
-				<a href="feed.html">Library</a>
+				<a href="feed.html">Main Feed</a>
 				<a href="inbox.html">Inbox</a>
 				<a href="profile.html">Profile</a>
 				<a href="about.html">About</a>
@@ -19,7 +19,28 @@
 		</div>
 
 		<div id="middle_section">
-			<h2>Novel Library</h2>
+			<h2>Main Feed</h2>
+
+			<div id="box2">
+				<h3>Create a Post</h3>
+				what novel are you reading today?
+				<input id='post_text' type='text'>
+				<button type="button" onclick="postButton( document.getElementById('post_text').value )">Post to Feed</button>
+			</div>
+
+			<div id="box2">
+				<h3>Posted by: @Gwapo</h3>
+				<p>Just finished reading chapter 3,213 of Shadow Slave instead of doing my assignment. Sunny is the GOAT.</p>
+				<button type="button" onclick="likeButton()">Like Post</button>
+			</div>
+
+			<div id="box2">
+				<h3>Posted by: @Rodel</h3>
+				<p>Anyone here finished Omniscient Reader's Viewpoint? That 514th chapter + epilogue broke my heart bro 10/10.</p>
+				<button type="button" onclick="likeButton()">Like Post</button>
+			</div>
+
+			<h2>Featured Novels</h2>
 
 			<div id="row">
 
@@ -41,7 +62,7 @@
 
 				<div id="box1">
 					<img src="../assets/img/novel3.png">
-					<h3>Omniscient Reader’s Viewpoint </h3>
+					<h3>Omniscient Reader’s Viewpoint</h3>
 					<p>Chapters: 514 + 37 epilogue</p>
 					<p>Kim Dokja is an ordinary office worker whose sole interest is reading his favorite web novel, "Three Ways to Survive in a Ruined World". For over a decade, he was the only consistent reader sticking through all 3,149 chapters while everyone else gave up.</p>
 					<button type="button" onclick="readButton()">Read Novel</button>
@@ -51,7 +72,7 @@
 		</div>
 
 		<div id="bottom_section">
-			<p>NovelLight Library</p>
+			<p>NovelLight Main Feed</p>
 		</div>
 
 		<script src="../src/js/main.js"></script>
