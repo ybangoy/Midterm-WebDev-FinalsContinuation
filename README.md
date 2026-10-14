@@ -22,9 +22,9 @@ assets/img folder has the site images likenovel cover pictures and profile pictu
 Functions for each page:
 
 index.html: The home page with a welcome box and a login box on the right side.
-login.html: Lets the user log in with gwaspo and 1233 and goes to the library page.
+login.html: Lets the user log in with gwaspo and 1233 and goes to the Main Feed page.
 signup.html: Has input boxes for creating a new username and password and goes to login.html.
-feed.html (Library): Displays 3 light novels in a row using flexbox with a Read Novel button on each box.
+feed.html (Feed): Displays 3 light novels in a row using flexbox with a Read Novel button on each box.
 profile.html: Shows the user profile picture, username, and bookmarked novels.
 inbox.html: Shows 2 messages (one from a classmate and one from Truck-kun) with reply input boxes.
 about.html: Explains what the website is for.
