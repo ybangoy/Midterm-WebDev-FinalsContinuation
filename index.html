@@ -1,1 +1,48 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>NovelLight</title>
+		<link rel="stylesheet" href="src/css/style.css">
+	</head>
 
+	<body>
+
+		<div id="top_section">
+			<h1 onclick="document.location.href = 'index.html'">NovelLight</h1>
+			<div>
+				<a href="index.html">Home</a>
+				<a href="pages/login.html">Login</a>
+				<a href="pages/signup.html">Signup</a>
+				<a href="pages/about.html">About</a>
+			</div>
+		</div>
+
+		<div id="middle_section">
+			<div id="row">
+
+				<div id="box2">
+					<h2>Welcome to NovelLight</h2>
+					<p>Read light novels and webnovels online with no ads built solely for novel gooners.</p>
+					<p>Login on the right using user: gwapo and pass: 123</p>
+				</div>
+
+				<div id="box3">
+					<h3>Login</h3>
+					username
+					<input id='user' type='text'>
+					password
+					<input id='pass' type='text'>
+
+					<button type="button" onclick="clickButton( document.getElementById('user').value ,document.getElementById('pass').value )">Click Me!</button>
+				</div>
+
+			</div>
+		</div>
+
+		<div id="bottom_section">
+			<p>NovelLight Webnovel Site</p>
+		</div>
+
+		<script src="src/js/main.js"></script>
+	</body>
+</html>
