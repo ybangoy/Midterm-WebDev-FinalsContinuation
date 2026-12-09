@@ -71,7 +71,7 @@ So...
    
  ## Ignore me - Seed the starter database inside `Finals\NovelLight`: python app.py
  
-2. Start the FastAPI server
+2. Start the FastAPI server (IMPORTANT!!)
 - uvicorn main:app --reload
   
 3. Open index.html in your browser.
