@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Signup</title>
+		<link rel="stylesheet" href="../src/css/style.css">
+		<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+	</head>
+
+	<body>
+
+		<div id="top_section">
+			<h1 onclick="goHome()">NovelLight</h1>
+			<div>
+				<a href="../index.html">Home</a>
+				<a href="login.html">Login</a>
+				<a href="signup.html">Signup</a>
+				<a href="about.html">About</a>
+			</div>
+		</div>
+
+		<div id="middle_section">
+			<div id="box3">
+				<h2>Signup Page</h2>
+				new username
+				<input id="user" type="text">
+				new password
+				<input id="pass" type="password">
+				confirm password
+				<input id="confirm_pass" type="password">
+
+				<button type="button" onclick="signupButton(document.getElementById('user').value, document.getElementById('pass').value, document.getElementById('confirm_pass').value)">Sign Up</button>
+			</div>
+		</div>
+
+		<div id="bottom_section">
+			<p>NovelLight Signup</p>
+		</div>
+
+		<script src="../src/js/main.js"></script>
+	</body>
+</html>

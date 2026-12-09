@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Inbox</title>
+		<link rel="stylesheet" href="../src/css/style.css">
+		<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+	</head>
+
+	<body>
+
+		<div id="top_section">
+			<h1 onclick="document.location.href = 'feed.html'">NovelLight</h1>
+			<div>
+				<a href="feed.html">Main Feed</a>
+				<a href="inbox.html">Inbox</a>
+				<a href="profile.html">Profile</a>
+				<a href="about.html">About</a>
+				<a href="#" onclick="logoutButton()">Logout</a>
+			</div>
+		</div>
+
+		<div id="middle_section">
+			<h2>My Inbox</h2>
+			<div id="messages_list"></div>
+		</div>
+
+		<div id="bottom_section">
+			<p>NovelLight Inbox</p>
+		</div>
+
+		<script src="../src/js/main.js"></script>
+		<script>
+			loadInbox();
+		</script>
+	</body>
+</html>

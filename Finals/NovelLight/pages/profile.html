@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Profile</title>
+		<link rel="stylesheet" href="../src/css/style.css">
+		<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+	</head>
+
+	<body>
+
+		<div id="top_section">
+			<h1 onclick="document.location.href = 'feed.html'">NovelLight</h1>
+			<div>
+				<a href="feed.html">Main Feed</a>
+				<a href="inbox.html">Inbox</a>
+				<a href="profile.html">Profile</a>
+				<a href="about.html">About</a>
+				<a href="#" onclick="logoutButton()">Logout</a>
+			</div>
+		</div>
+
+		<div id="middle_section">
+			<div id="box2">
+				<img src="../assets/img/pfp.png">
+				<h2 id="profile_username">User: Gwapo</h2>
+				<p id="profile_role">Role: admin</p>
+				<p>Favorite Genre: Isekai and Fantasy</p>
+				<p>Bookmarked Novels: Shadow Slave, Solo Leveling, Omniscient Reader's Viewpoint</p>
+			</div>
+		</div>
+
+		<div id="bottom_section">
+			<p>NovelLight Profile</p>
+		</div>
+
+		<script src="../src/js/main.js"></script>
+		<script>
+			loadProfile();
+		</script>
+	</body>
+</html>

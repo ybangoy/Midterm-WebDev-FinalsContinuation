@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Main Feed</title>
+		<link rel="stylesheet" href="../src/css/style.css">
+		<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+	</head>
+
+	<body>
+
+		<div id="top_section">
+			<h1 onclick="document.location.href = 'feed.html'">NovelLight</h1>
+			<div>
+				<a href="feed.html">Main Feed</a>
+				<a href="inbox.html">Inbox</a>
+				<a href="profile.html">Profile</a>
+				<a href="about.html">About</a>
+				<a href="#" onclick="logoutButton()">Logout</a>
+			</div>
+		</div>
+
+		<div id="middle_section">
+			<h2>Main Feed</h2>
+
+			<div id="box2">
+				<h3>Create a Post</h3>
+				what novel are you reading today?
+				<input id="post_text" type="text">
+				<button type="button" onclick="postButton(document.getElementById('post_text').value)">Post to Feed</button>
+			</div>
+
+			<div id="posts_list"></div>
+
+			<h2>Featured Novels</h2>
+
+			<div id="admin_novel_box" style="display:none; width:600px; background-color:white; margin:10px; padding:15px; flex-direction:column;">
+				<h3>Admin: Add Featured Novel</h3>
+				Title
+				<input id="novel_title" type="text">
+				Chapters
+				<input id="novel_chapters" type="text">
+				Description
+				<input id="novel_desc" type="text">
+				<button type="button" onclick="addNovelButton(document.getElementById('novel_title').value, document.getElementById('novel_chapters').value, document.getElementById('novel_desc').value)">Add Novel</button>
+			</div>
+
+			<div id="row"></div>
+		</div>
+
+		<div id="bottom_section">
+			<p>NovelLight Main Feed</p>
+		</div>
+
+		<script src="../src/js/main.js"></script>
+		<script>
+			loadFeed();
+		</script>
+	</body>
+</html>
