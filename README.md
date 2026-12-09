@@ -49,6 +49,14 @@ Requirements:
 
 # FINALS (NEW) - Documentation
 
+# Navigation Patch Changes
+
+So...
+- Home (index.html): Removed the repeated login form and centered only the welcome message, so logging in now happens only on pages/login.html.
+- Signup (pages/signup.html): Kept the signup flow simple with password confirmation, and once submitted it logs the user in and redirects directly to pages/feed.html. and not just keep you on the same page.
+- About (pages/about.html): Fixed the navigation so visitors who are not logged in only see Home | Login | Signup | About and cannot jump directly into the feed. Logged-in users see Main Feed | Inbox | Profile | About | Logout.
+- Protected Pages (feed.html, inbox.html, profile.html): Added a login check so unauthenticated users are redirected to pages/login.html, and Logout clears the saved session and returns to index.html.
+
 ## Files
 - database.py - creates the SQLite connection (`database.db`) and tables
 - models.py - SQLModel tables (`User`, `Post`, `Novel`, `Message`)
