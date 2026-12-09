@@ -1,4 +1,4 @@
-# Midterm-Web-Dev
+# NovelLight Midterm-Web-Dev (Initial)
 
 Documentation for NovelLight
 
@@ -33,3 +33,52 @@ CSS and JS used:
 For CSS, I used display:flex, flex-direction:column, justify-content:center, justify-content:space-between, and align-items:center inside #top_section, #middle_section, #bottom_section, #row, and #box1, #box2, #box3 just like in our flexbox lecture lesson.
 
 For JavaScript, I used document.getElementById().value to get the input text, if else statements to check the username and password, alert() to show pop up messages, console.log() to print in the console, and document.location.href to move to another page when clicking buttons or clicking the NovelLight header.
+
+
+---
+
+# Finals Continuation Backend Support
+
+Instruction: Continue Midterm Project (front end social media app)
+
+Requirements:
+1. use fastapi
+2. authorization
+3. authentication
+4. documentation
+
+# FINALS (NEW) - Documentation
+
+## Files
+- database.py - creates the SQLite connection (`database.db`) and tables
+- models.py - SQLModel tables (`User`, `Post`, `Novel`, `Message`)
+- app.py - inserts initial users, posts, novels, and inbox messages
+- main.py - FastAPI app with CORS, routes, SHA-256 authentication, and role/owner authorization
+- index.html, pages/ - frontend pages connected with Axios (`src/js/main.js`)
+
+## How to Run
+
+1. Install packages if needed: (In powershell/terminal)
+- pip install fastapi uvicorn sqlmodel
+   
+ ## Ignore me - Seed the starter database inside `Finals\NovelLight`: python app.py
+ 
+2. Start the FastAPI server
+- uvicorn main:app --reload
+  
+3. Open index.html in your browser.
+
+## Demo Accounts
+
+- Admin: username `gwapo`, password `123` (can add featured novels and delete any post)
+- User: username `rodel`, password `123` (can post, like, reply, and delete own posts)
+
+## Security and Authorization
+
+- Authentication: Passwords are hashed using `hashlib.sha256` before saving in `database.db` and checked on `/Login`.
+- Authorization:
+  - Feed, Inbox, and Profile redirect to `login.html` if not logged in.
+  - Only registered users can create posts or send inbox replies.
+  - Only the post author or an `admin` can delete a post (`DELETE /Post/{id}`).
+  - Only an `admin` user can add a featured novel (`POST /Novel`).
+
